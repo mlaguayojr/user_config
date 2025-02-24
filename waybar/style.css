@@ -1,0 +1,143 @@
+* {
+    font-family: 'Noto Sans Mono', 'Font Awesome 6 Free', 'Font Awesome 6 Brands', monospace;
+    font-size: 14px;
+}
+
+window#waybar {
+    background: rgb(40, 40, 43);
+    color: white;
+}#battery {
+  color: white;
+}
+
+#battery.charging {
+  color: rgb(44, 204, 211);
+}
+#bluetooth {
+  color: white;
+}
+
+#bluetooth.on {
+  color: white;
+}
+
+#bluetooth.off {
+  color: red;
+}
+
+#bluetooth.disabled {
+  color: red;
+}
+#backlight {
+  color: white;
+}
+#clock {
+  color: white;
+}
+#network {
+  color: white;
+}
+
+#network.disconnected {
+  color: blue;
+}
+
+#network.disabled {
+  color: red;
+}
+#privacy {
+  color: white;
+}
+
+#privacy-item {
+  
+}
+
+#privacy-item.screenshare {
+  
+}
+
+#privacy-item.audio-in {
+  
+}
+
+#privacy-item.audio-out {
+  
+}
+#tray {
+  color: white;
+  margin-right: 10px;
+  border-radius: 10px;
+  padding-left: 7px;
+  padding-right: 5px;
+}
+
+#tray menu {
+  color: white;
+  background: rgb(40, 40, 43);
+}
+
+#tray > .passive {
+  color: blue;
+}
+
+#tray > .active {
+  color: green;
+}
+
+#tray > .needs-attention {
+  color: orange;
+}
+
+#tray > .passive:hover,
+#tray > .active:hover,
+#tray > .needs-attention:hover {
+  color: rgb(9, 68, 60);
+}
+#useractions {
+}
+
+#useractions:hover {
+  /* background: rgb(9, 68, 60); */
+  /* border-radius: 20px; */
+}
+
+#user {
+  color: white;
+}
+
+#custom-lock {
+}
+
+#custom-logout,
+#custom-lock,
+#custom-reboot,
+#custom-power {
+  color: white;
+}
+
+#custom-power {
+}
+
+#custom-logout:hover,
+#custom-lock:hover,
+#custom-reboot:hover,
+#custom-power:hover {
+  /* background: rgb(39, 126, 113); */
+}
+#wireplumber {
+  color: white;
+  /* background: rgb(40, 40, 43); */
+}
+#workspaces {
+  color: white;
+}
+
+#workspaces button {
+  background: transparent;
+  color: white;
+}
+
+#workspaces button.active {
+  background: rgb(9, 68, 62);
+}

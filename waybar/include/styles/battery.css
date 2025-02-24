@@ -1,0 +1,7 @@
+#battery {
+  color: white;
+}
+
+#battery.charging {
+  color: rgb(44, 204, 211);
+}

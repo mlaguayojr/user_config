@@ -1,0 +1,14 @@
+{
+  "hyprland/workspaces": {
+    "format": "{icon}{windows}",
+    "on-click": "activate",
+    "format-icons": {
+      "active": "",
+      "default": ""
+    },
+    "persistent-workspaces": {
+      "*": [1, 2, 3, 4]
+    },
+    "format-window-separator": "|"
+  }
+}

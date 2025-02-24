@@ -1,0 +1,7 @@
+{
+  "bluetooth": {
+    "format": "",
+    "tooltip-format": "{status} BT",
+    "format-disabled": "off"
+  }
+}

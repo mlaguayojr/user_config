@@ -1,0 +1,31 @@
+#useractions {
+}
+
+#useractions:hover {
+  /* background: rgb(9, 68, 60); */
+  /* border-radius: 20px; */
+}
+
+#user {
+  color: white;
+}
+
+#custom-lock {
+}
+
+#custom-logout,
+#custom-lock,
+#custom-reboot,
+#custom-power {
+  color: white;
+}
+
+#custom-power {
+}
+
+#custom-logout:hover,
+#custom-lock:hover,
+#custom-reboot:hover,
+#custom-power:hover {
+  /* background: rgb(39, 126, 113); */
+}

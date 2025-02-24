@@ -1,0 +1,15 @@
+#bluetooth {
+  color: white;
+}
+
+#bluetooth.on {
+  color: white;
+}
+
+#bluetooth.off {
+  color: red;
+}
+
+#bluetooth.disabled {
+  color: red;
+}

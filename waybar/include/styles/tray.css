@@ -1,0 +1,30 @@
+#tray {
+  color: white;
+  margin-right: 10px;
+  border-radius: 10px;
+  padding-left: 7px;
+  padding-right: 5px;
+}
+
+#tray menu {
+  color: white;
+  background: rgb(40, 40, 43);
+}
+
+#tray > .passive {
+  color: blue;
+}
+
+#tray > .active {
+  color: green;
+}
+
+#tray > .needs-attention {
+  color: orange;
+}
+
+#tray > .passive:hover,
+#tray > .active:hover,
+#tray > .needs-attention:hover {
+  color: rgb(9, 68, 60);
+}

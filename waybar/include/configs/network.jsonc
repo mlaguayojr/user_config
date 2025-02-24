@@ -1,0 +1,9 @@
+{
+  "network": {
+    "justify": "center",
+    "format-wifi": "",
+    "tooltip-format-wifi": "{essid}",
+    "format-disconnected": "NO  ",
+    "tooltip-format-disconnected": "NO NET"
+  }
+}

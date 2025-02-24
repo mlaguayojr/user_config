@@ -1,0 +1,15 @@
+{
+  "clock": {
+    "format": " {:%m/%d/%y %I:%M} ",
+    "timezone": "America/New_York",
+    "tooltip": true,
+    "tooltip-format": "<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "month",
+      "format": {
+        "today": "<span color='#ff6699'><b>{}</b></span>"        
+      }
+    }
+  },
+  "justify": "center"
+}

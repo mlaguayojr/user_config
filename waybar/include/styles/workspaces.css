@@ -1,0 +1,12 @@
+#workspaces {
+  color: white;
+}
+
+#workspaces button {
+  background: transparent;
+  color: white;
+}
+
+#workspaces button.active {
+  background: rgb(9, 68, 62);
+}

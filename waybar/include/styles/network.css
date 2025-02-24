@@ -1,0 +1,11 @@
+#network {
+  color: white;
+}
+
+#network.disconnected {
+  color: blue;
+}
+
+#network.disabled {
+  color: red;
+}
