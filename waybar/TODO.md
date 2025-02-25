@@ -1,10 +1,16 @@
 TODO:
-- Create Private Repo for dotfiles
-  - [ ] Wofi
-  - [ ] Waybar
-  - [ ] Hyprland
-  - [ ] Hyprpapr
-  
+- Performance
+  - [] Add button for different performance profiles
+    - [] Performance
+    - [] Balance
+    - [] Battery-Saver
+    
+- Workspaces
+  - [] Fix last button to have rounded borders
+
+- Window
+  - [] Fix general style
+    
 - Startup Apps
   - [ ] Deja Backups
   - [ ] Enable Keyring
