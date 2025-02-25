@@ -1,14 +1,14 @@
 #tray {
   background: rgb(40, 40, 43);
-  /* color: white; */
-  margin-left: 5px;
+  margin: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
   border-radius: 10px;
-  font-size: 5px;
 }
 
 #tray menu {
+  background: rgb(40, 40, 43);
   color: white;
-  font-size: 5px;
 }
 
 #tray > .passive {

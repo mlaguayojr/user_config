@@ -1,6 +1,6 @@
 {
   "tray": {
-    "icon-size": 12,
+    "icon-size": 24,
     "spacing": 5,
     "show-passive-items": true,
   }
