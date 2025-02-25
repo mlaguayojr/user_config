@@ -1,6 +1,6 @@
 {
   "hyprland/window": {
-    "format": "{icon} {title}",
+    "format": "{}",
     "separate-outputs": true
   }
 }

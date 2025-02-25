@@ -1,0 +1,12 @@
+#window {
+  margin-top: 5px;
+  margin-left: 5px;
+  background: rgb(40, 40, 43);
+  border-radius: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+window#waybar.empty #window{
+  background: transparent;
+}
