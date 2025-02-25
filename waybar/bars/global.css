@@ -1,9 +1,13 @@
 * {
     font-family: 'Noto Sans Mono', 'Font Awesome 6 Free', 'Font Awesome 6 Brands', monospace;
-    font-size: 14px;
+    font-size: 12px;
 }
 
 window#waybar {
-    background: rgb(40, 40, 43);
+    background: transparent;
     color: white;
 }
+
+/* .module-left { */
+    /* margin: 10px 5px 5px 5px; */
+/* } */
