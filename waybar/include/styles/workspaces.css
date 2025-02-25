@@ -1,12 +1,35 @@
 #workspaces {
+  background: rgb(40, 40, 43);
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+#workspaces:nth-child(1),
+#workspaces button:nth-child(1) {
+  border-radius: 0px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+#workspaces:nth-child(n+2),
+#workspaces button:nth-child(n+2) {
+  border-radius: 0px;
+}
+  
+#workspaces:nth-child(n+4),
+#workspaces button:nth-child(n+4) {
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+#workspaces .active {
   color: white;
+}
+
+#workspaces button:hover {
+  background: rgb(9, 68, 62);
 }
 
 #workspaces button {
-  background: transparent;
-  color: white;
-}
-
-#workspaces button.active {
-  background: rgb(9, 68, 62);
+  color: rgb(9, 68, 62);
 }
