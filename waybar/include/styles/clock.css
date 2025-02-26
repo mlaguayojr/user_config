@@ -1,5 +1,6 @@
 #clock {
+  margin: 5px;
   background: rgb(40, 40, 43);
-  border-radius: 10px;
+  border-radius: 5px;
   color: white;
 }
