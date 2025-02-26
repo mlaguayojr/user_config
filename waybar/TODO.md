@@ -1,9 +1,9 @@
 TODO:
 - Performance
-  - [] Add button for different performance profiles
-    - [] Performance
-    - [] Balance
-    - [] Battery-Saver
+  - [x] Add button for different performance profiles
+    - [x] Performance
+    - [x] Balance
+    - [x] Battery-Saver
     
 - Workspaces
   - [] Fix last button to have rounded borders
@@ -33,7 +33,7 @@ TODO:
   - [ ] change icon when charging
    
 - Tray
-  - [ ] configure spacing
+  - [x] configure spacing
   
 - Privacy
   - [ ] screenshare

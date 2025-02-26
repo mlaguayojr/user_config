@@ -13,6 +13,7 @@
     "privacy"
   ],
   "modules-right": [
+    "power-profiles-daemon",
     "tray",
     "bluetooth",
     "network",
@@ -22,6 +23,7 @@
     "group/useractions"
   ],
   "include": [
+    "~/.config/waybar/include/configs/power-profiles.jsonc",
     "~/.config/waybar/include/configs/privacy.jsonc",
     "~/.config/waybar/include/configs/window.jsonc",
     "~/.config/waybar/include/configs/tray.jsonc",
