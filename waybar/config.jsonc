@@ -1,7 +1,6 @@
 {
   "name": "main",
-  // "output": "eDP-1",
-  "layer": "top",
+  "layer": "bottom",
   "height": 42,
   "reload_style_on_change": true,
   "modules-left": [
@@ -20,7 +19,7 @@
     "backlight",
     "wireplumber",
     "battery",
-    "group/useractions"
+    "custom/useractions"
   ],
   "include": [
     "~/.config/waybar/include/configs/power-profiles.jsonc",
@@ -33,7 +32,7 @@
     "~/.config/waybar/include/configs/bluetooth.jsonc",
     "~/.config/waybar/include/configs/volume.jsonc",
     "~/.config/waybar/include/configs/battery.jsonc",
-    "~/.config/waybar/include/configs/user.jsonc",
+    "~/.config/waybar/include/useractions/user.jsonc",
     "~/.config/waybar/include/configs/brightness.jsonc"
   ]
 }

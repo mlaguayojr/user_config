@@ -1,4 +1,7 @@
 TODO:
+- Separate each module into thier own folder
+  - each folder will include menu, css, jsonc, etc.
+
 - Performance
   - [x] Add button for different performance profiles
     - [x] Performance
@@ -7,10 +10,7 @@ TODO:
     
 - Workspaces
   - [] Fix last button to have rounded borders
-
-- Window
-  - [] Fix general style
-    
+   
 - Startup Apps
   - [ ] Deja Backups
   - [ ] Enable Keyring
@@ -31,17 +31,11 @@ TODO:
 
 - Battery
   - [ ] change icon when charging
-   
-- Tray
-  - [x] configure spacing
-  
+
 - Privacy
   - [ ] screenshare
   - [ ] location
   - [ ] mic in
-
-- Window
-  - [ ] Title
 
 - Configure Wofi
   - [X] added styling (~/.config/wofi/style.css)

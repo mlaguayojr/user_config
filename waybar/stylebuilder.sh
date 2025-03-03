@@ -6,10 +6,10 @@ style=~/.config/waybar/style.css
 
 # Get CSS for Bars
 cat ~/.config/waybar/bars/global.css > $style
-cat ~/.config/waybar/bars/left.css >> $style
-cat ~/.config/waybar/bars/center.css >> $style
-cat ~/.config/waybar/bars/right.css >> $style
+# cat ~/.config/waybar/bars/left.css >> $style
+# cat ~/.config/waybar/bars/center.css >> $style
+# cat ~/.config/waybar/bars/right.css >> $style
 
 
 # Get CSS for Modules
-cat ~/.config/waybar/include/styles/*.css >> $style
+cat ~/.config/waybar/include/*/*.css >> $style
