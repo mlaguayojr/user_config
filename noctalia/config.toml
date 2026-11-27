@@ -1,13 +1,11 @@
 [theme]
 mode = "dark"
 
-[appearance]
-corner_radius = 0
-border_width = 1
-
 [shell]
 time_format = "{:%-I:%M %p}"
 date_format = "%F"
+avatar_path = "/home/mario/.config/noctalia/profile.png"
+circular_avatar = true
 
 [bar.default]
 position = "top"
