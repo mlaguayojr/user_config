@@ -14,6 +14,10 @@ reserve_space = true
 radius = 0
 margin_ends = 0
 
+[bar.default.monitor.DP-1]
+thickness = 65
+scale = 1.5
+
 [widget.clock]
 format = "{:%-I:%M %p}"
 timezone = "America/New_York"
@@ -43,3 +47,7 @@ colorize_icons = true
 show_icons = true
 active_pill_size = 1.0
 inactive_pill_size = 1.0
+
+[wallpaper]
+enabled = false
+
