@@ -36,10 +36,17 @@ hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
-hl.bind(mainMod .. " + ctrl + left", hl.dsp.window.resize({x = -10, y = 0, relative = true}), { mouse = false })
-hl.bind(mainMod .. " + ctrl + right", hl.dsp.window.resize({x = 10, y = 0, relative = true}), { mouse = false })
-hl.bind(mainMod .. " + ctrl + up", hl.dsp.window.resize({x = 0, y = -10, relative = true}), { mouse = false })
-hl.bind(mainMod .. " + ctrl + down", hl.dsp.window.resize({x = 0, y = 10, relative = true}), { mouse = false })
+
+-- Drag/move window with SUPER + Left Mouse Button (272)
+hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
+
+-- Resize window with SUPER + Right Mouse Button (273)
+hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+hl.bind(mainMod .. " + ctrl + left", hl.dsp.window.resize({x = -10, y = 0, relative = true}), { mouse = false, repeating = true })
+hl.bind(mainMod .. " + ctrl + right", hl.dsp.window.resize({x = 10, y = 0, relative = true}), { mouse = false, repeating = true })
+hl.bind(mainMod .. " + ctrl + up", hl.dsp.window.resize({x = 0, y = -10, relative = true}), { mouse = false, repeating = true })
+hl.bind(mainMod .. " + ctrl + down", hl.dsp.window.resize({x = 0, y = 10, relative = true}), { mouse = false, repeating = true })
 
 hl.bind(mainMod .. " + SHIFT + left", hl.dsp.window.move({ direction = "left" }) )
 hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ direction = "right" }) )
