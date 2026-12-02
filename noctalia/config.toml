@@ -19,7 +19,7 @@ thickness = 65
 scale = 1.5
 
 [widget.clock]
-format = "{:%-I:%M %p}"
+format = "{:%A} {:%m-%d-%Y} {:%-I:%M %p}"
 timezone = "America/New_York"
 
 [widget.network]
@@ -50,4 +50,3 @@ inactive_pill_size = 1.0
 
 [wallpaper]
 enabled = false
-
