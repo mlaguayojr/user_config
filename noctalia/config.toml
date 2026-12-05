@@ -3,7 +3,7 @@ mode = "dark"
 
 [shell]
 time_format = "{:%-I:%M %p}"
-date_format = "%F"
+date_format = "%d.%m.%Y"
 avatar_path = "/home/mario/.config/noctalia/profile.png"
 circular_avatar = true
 
@@ -19,7 +19,7 @@ thickness = 65
 scale = 1.5
 
 [widget.clock]
-format = "{:%A} {:%m-%d-%Y} {:%-I:%M %p}"
+format = "{:%A} {:%m.%d.%Y} {:%-I:%M %p}"
 timezone = "America/New_York"
 
 [widget.network]
@@ -50,3 +50,11 @@ inactive_pill_size = 1.0
 
 [wallpaper]
 enabled = false
+
+[lockscreen]
+enabled = true
+lock_before_suspend = true
+dnd = true
+fingerprint = true
+allow_empty_password = false
+blurred_desktop = true
