@@ -1,0 +1,9 @@
+[plugins]
+enabled = [
+  "andrewdems/printers",
+  "kenn/keybind-cheatsheet"
+]
+auto_update = "official"
+
+[plugin_settings."andrewdems/printers"]
+show_when_idle = true

@@ -1,0 +1,18 @@
+[shell]
+lang = "en-US"
+telemetry_enabled = false
+show_location = false
+time_format = "{:%-I:%M %p}"
+date_format = "%d.%m.%Y"
+avatar_path = "/home/mario/.config/noctalia/profile.png"
+circular_avatar = true
+
+[shell.panel]
+transparency_mode = "glass"
+
+[shell.window_switcher]
+style = "carousel"
+mru = true
+
+[shell.screenshot]
+directory = "/home/mario/Pictures/Screenshots/"

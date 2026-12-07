@@ -1,4 +1,7 @@
-Current configs for my user session.
+# USER_CONFIG
 
-[Hyprland](https://hypr.land/)
-[Noctalia](https://docs.noctalia.dev/noctalia/)
+## Current System
+Originally Fedora KDE, but I've been playing with:
+ - [Noctalia](https://docs.noctalia.dev/noctalia/)
+
+## Noctalia Plugins

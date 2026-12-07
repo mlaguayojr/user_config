@@ -1,0 +1,13 @@
+[wallpaper]
+enabled = true
+per_monitor_directories = true
+
+[wallpaper.monitor.eDP-1]
+# laptop
+enabled = true
+directory = "~/.config/noctalia/wallpapers/eDP-1"
+
+[wallpaper.monitor.DP-1]
+# dell monitor
+enabled = true
+directory = "~/.config/noctalia/wallpapers/DP-1"

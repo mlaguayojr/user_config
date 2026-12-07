@@ -1,0 +1,32 @@
+[widget.clock]
+format = "{:%A} {:%m.%d.%Y} {:%-I:%M %p}"
+timezone = "America/New_York"
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+show_label = false
+
+[widget.brightness]
+show_label = false
+
+[widget.battery]
+show_label = false
+
+[widget.media]
+hide_when_idle = true
+hide_when_no_media = true
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+style = "regular"
+colorize_icons = true
+show_icons = true
+active_pill_size = 1.0
+inactive_pill_size = 1.0
+
+[widget.screenshot]
+glyph = "screenshot"

@@ -1,0 +1,7 @@
+[lockscreen]
+enabled = true
+lock_before_suspend = true
+dnd = true
+fingerprint = true
+allow_empty_password = false
+blurred_desktop = true
