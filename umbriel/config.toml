@@ -1,0 +1,64 @@
+[appearance]
+border_width = 2
+corner_radius = 0
+
+[general]
+autostart = ["noctalia -d"]
+
+[input]
+middle_click_paste = true
+
+[input.keyboard]
+layout = "us"
+
+[keybinds]
+"Mod+Q" = "spawn kitty"
+"Mod+C" = "window-close"
+"Mod+E" = "spawn luciole"
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+"Mod+Shift+Left" = "window-move-left"
+"Mod+Shift+Right" = "window-move-right"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Alt+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Ctrl+Mod+Left" = "window-modify-width-left +0.05"
+"Ctrl+Mod+Right" = "window-modify-width-left -0.05"
+
+[input.touchpad]
+enabled = true
+disable_while_typing = true
+disable_on_external_mouse = true
+scroll_method = "two_finger"
+
+[layout]
+mode = "master"
+gap = 2
+
+[output.eDP-1]
+# laptop
+mode = "1920x1080@60"
+position = [0,0]
+scale = 1
+# focus_at_startup = true
+workspaces = 4
+
+[output.DP-1]
+# dell monitor
+mode = "3840x2160@60"
+position = [-3840,0]
+scale = 1
+workspaces = 4
+
+[events]
+lid_close = "umbriel msg output-disable DP-1"

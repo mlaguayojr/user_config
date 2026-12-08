@@ -1,5 +1,11 @@
+[widget.active_window]
+display = "icon_and_text"
+title_scroll = "on_hover"
+min_length = 80
+max_length = 260
+
 [widget.clock]
-format = "{:%A} {:%m.%d.%Y} {:%-I:%M %p}"
+format = "{:%A} {:%m/%d/%y} {:%-I:%M %p}"
 timezone = "America/New_York"
 
 [widget.network]
@@ -19,7 +25,7 @@ hide_when_idle = true
 hide_when_no_media = true
 
 [widget.wallpaper]
-enabled = false
+enabled = true
 
 [widget.workspaces]
 style = "regular"

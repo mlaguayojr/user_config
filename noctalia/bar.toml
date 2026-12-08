@@ -1,10 +1,10 @@
 [bar.default]
 position = "top"
 enabled = true
-reserve_space = true
+# reserve_space = true
 radius = 0
 margin_ends = 0
-start = ["launcher", "workspaces"]
+start = ["launcher", "workspaces", "active_window"]
 center = ["clock"]
 end = [
   "media",
